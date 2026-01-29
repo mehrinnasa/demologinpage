@@ -1,0 +1,13 @@
+.root {
+    -fx-background-color: #E9EEF5;
+}
+.login-box {
+    -fx-background-color: #FF9FFF;
+    -fx-padding: 40;
+    -fx-background-radius: 20 0 0 20;
+}
+.card {
+    -fx-background-color: #5c91ae;
+    -fx-background-radius: 20;
+}
+
